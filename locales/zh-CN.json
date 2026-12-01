@@ -1,0 +1,16 @@
+{
+  "displayName": "pydicom DICOM 研究工具",
+  "shortDescription": "在本地检查 DICOM 研究数据并进行假名化处理",
+  "longDescription": "使用 pydicom 以隐私保护为优先，在本地检查 DICOM 元数据、预检传输语法、解码像素、规划帧处理、生成非诊断性渲染，并审查范围受限的假名化结果。不声称符合监管去标识要求或具有诊断有效性。",
+  "developerName": "K-Dense Inc.；WestSen2 移植至 Kimi",
+  "tryPrompts": [
+    "检查这些已获授权的本地 DICOM 文件的元数据和传输语法，不要暴露标识符。",
+    "规划一次范围受限的 pydicom 假名化审查，并说明其合规限制。"
+  ],
+  "skillOverrides": {
+    "pydicom": {
+      "displayName": "pydicom DICOM 研究工具",
+      "description": "在本地检查 DICOM 研究数据并进行假名化处理"
+    }
+  }
+}

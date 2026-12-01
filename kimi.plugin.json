@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "pydicom",
+  "version": "0.1.0",
+  "description": "Inspect authorized local DICOM files, plan pixel decoding, and audit bounded pseudonymization with privacy-first pydicom workflows.",
+  "keywords": [
+    "pydicom",
+    "DICOM",
+    "medical imaging research",
+    "privacy",
+    "pseudonymization"
+  ],
+  "author": "K-Dense Inc.; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "pydicom DICOM Research Tools",
+    "shortDescription": "Inspect and pseudonymize DICOM research data locally",
+    "longDescription": "Use pydicom for privacy-conscious local DICOM metadata inspection, transfer-syntax preflight, pixel decoding, frame planning, non-diagnostic rendering, and bounded pseudonymization audits. Do not claim regulatory deidentification or diagnostic validity.",
+    "developerName": "K-Dense Inc.; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/pydicom",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Inspect the metadata and transfer syntax of these authorized local DICOM files without exposing identifiers.",
+      "Plan a bounded pydicom pseudonymization audit and state its compliance limitations."
+    ],
+    "skillOverrides": {
+      "pydicom": {
+        "displayName": "pydicom DICOM Research Tools",
+        "description": "Inspect and pseudonymize DICOM research data locally"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
